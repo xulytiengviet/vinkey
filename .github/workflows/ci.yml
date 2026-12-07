@@ -24,9 +24,12 @@ jobs:
         shell: bash
       - run: npm run benchmark:expansion | tee benchmark-expansion.txt
         shell: bash
+      - run: npm run benchmark:personal | tee benchmark-personal.txt
+        shell: bash
       - uses: actions/upload-artifact@v4
         with:
-          name: vinkey-v021-benchmark
+          name: vinkey-v022-benchmark
           path: |
             benchmark-result.txt
             benchmark-expansion.txt
+            benchmark-personal.txt

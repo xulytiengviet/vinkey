@@ -1,4 +1,4 @@
-# VinKey 0.2.1 — Data Expansion
+# VinKey 0.2.2 — Personalized Intelligence
 
 VinKey là Studio nhập liệu tiếng Việt cục bộ. Gõ không dấu theo câu/cụm/đoạn; nếu đủ căn cứ thì khôi phục dấu. Telex/VNI chỉ là đường sửa khi khóa không dấu không khớp (hoặc chế độ gợi ý nâng cao). Bigram Viterbi v0.1 là baseline; v0.2 bổ sung bằng chứng N-gram 3–5 và beam search có giới hạn 32 trạng thái. Dữ liệu thật: 1.400 câu train UD-VTB và 60 câu seed; 1.448 câu sau khử trùng, 21.944 lượt âm tiết theo tokenizer chữ cái. 942 trigram, 362 fourgram, 157 fivegram giữ lại. Chế độ thận trọng đề xuất thay vì tự ghi đè khi tầng N-gram đổi lựa chọn.
 
@@ -33,3 +33,6 @@ Post-gate CI: [successful job and benchmark](https://github.com/xulytiengviet/vi
 
 ### Acceptance v0.2.1
 [CI 47730104633](https://github.com/xulytiengviet/vinkey/actions/runs/47730104633) passed. 22/22 pinned input hashes, 8/8 byte-identical generated files, 2540/2540 admitted aliases verified. UD dev unchanged 90.30%; React held-out 94.78% → 94.82% (one extra letter token), 77 segments. P95 React rises from 1.89 to 12.41 ms. The expansion profile is preview; choose v0.2 Pilot for lower latency. Results in data/expansion/benchmark-v021.json. New local-only intake can check rights metadata and SHA-256 before producing candidate JSONL; it cannot establish rights or PII safety on its own.
+
+## v0.2.2 Personalization
+Opt-in browser-local IndexedDB (default/work/research profiles); explicit candidate clicks and accepted next-phrase suggestions only. Personal aliases and snippets require a click; ranking never rewrites the baseline output. Eight authored seed domain packs (71 terms). Counts bounded to 1,500 per table, 90-day decay at ranking, no full typing history. JSON export/import (import disables learning), per-entry delete, forget and reset. Structured identifier screening is heuristic, not complete PII detection. No cloud sync, encryption at rest or OS-wide password-field detection. Personal replay benchmark is synthetic and does not establish general accuracy. v0.2.2 is Preview.

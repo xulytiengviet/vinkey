@@ -1,15 +1,16 @@
 {
   "name": "vinkey",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "private": true,
   "scripts": {
-    "test": "node test.cjs && node test-v2.cjs && node test-worker.cjs && node test-expansion.cjs && node test-import.cjs",
+    "test": "node test.cjs && node test-v2.cjs && node test-worker.cjs && node test-expansion.cjs && node test-import.cjs && node test-personal.cjs",
     "build:data": "node data/compiler.cjs",
     "export-lexicon": "node data/export-lexicon.cjs",
     "benchmark": "node benchmark.cjs",
     "build:expansion": "node data/expansion/build.cjs --write",
     "verify:expansion": "node data/expansion/build.cjs",
     "benchmark:expansion": "node benchmark-expansion.cjs",
-    "import:local": "node data/expansion/import-local.cjs"
+    "import:local": "node data/expansion/import-local.cjs",
+    "benchmark:personal": "node benchmark-personal.cjs"
   }
 }
