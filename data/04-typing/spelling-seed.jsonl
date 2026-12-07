@@ -1,0 +1,9 @@
+{"input":"tiegn","target":"tieng","error":"transpose","quality":"authored-example","split":"development"}
+{"input":"nghien cu","target":"nghien cuu","error":"deletion","quality":"authored-example","split":"development"}
+{"input":"nghieen","target":"nghien","error":"insertion","quality":"authored-example","split":"development"}
+{"input":"sửa tươi","target":"sữa tươi","error":"tone","quality":"authored-example","split":"development"}
+{"input":"bàn bạt công việc","target":"bàn bạc công việc","error":"coda","quality":"authored-example","split":"development"}
+{"input":"nghiêng cứu","target":"nghiên cứu","error":"rime","quality":"authored-example","split":"development"}
+{"input":"GitHub","target":"GitHub","error":"protect","quality":"authored-example","split":"development"}
+{"input":"API","target":"API","error":"protect","quality":"authored-example","split":"development"}
+{"input":"ESP32-S3","target":"ESP32-S3","error":"protect","quality":"authored-example","split":"development"}

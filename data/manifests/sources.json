@@ -1,0 +1,71 @@
+{
+  "schema": "vinkey-data/2",
+  "sources": [
+    {
+      "id": "ud-vtb",
+      "status": "included",
+      "revision": "fa7130860b65db9db342542c51dc57badd30fa9e",
+      "url": "https://github.com/UniversalDependencies/UD_Vietnamese-VTB",
+      "license": "CC-BY-SA-4.0",
+      "scope": "extracted train/dev text; separate data derivatives share-alike",
+      "trainBlob": "b9770becafcda80e7dd432151c19e65ed4fff852",
+      "devBlob": "aa3e2b59e85c8c54c28ea9f8da814f1368b63f80",
+      "licenseBlob": "410c7bb01820c06bc0d42b04c01687491ce2dc5c",
+      "trainRows": 1400,
+      "devRows": 1123,
+      "attribution": "UD Vietnamese-VTB contributors; Phuong-Thai Nguyen et al. 2009"
+    },
+    {
+      "id": "underthesea",
+      "status": "included-baseline",
+      "license": "Apache-2.0",
+      "url": "https://github.com/undertheseanlp/underthesea",
+      "sha256": "c00688e86f93c9db54db55e209c51f5318543f0692d4e46b73ec9a0e5898eecc"
+    },
+    {
+      "id": "authored-seed",
+      "status": "included",
+      "license": "Apache-2.0",
+      "quality": "unreviewed authored examples, not GOLD"
+    },
+    {
+      "id": "Database",
+      "status": "registry-reference",
+      "url": "https://github.com/xulytiengviet/Database",
+      "revision": "9919d1327b42c27c3b0880a3af6051d7a63420dc",
+      "registryBlob": "7db54098344f8eb3f1cad86889b26523a52deb9a"
+    },
+    {
+      "id": "VCor",
+      "status": "pending-rights"
+    },
+    {
+      "id": "CVNSS4.0-VTB-50K",
+      "status": "pending-rights-and-original-corpus"
+    },
+    {
+      "id": "CVNSS4.0-500K",
+      "status": "pending-rights-and-original-corpus"
+    },
+    {
+      "id": "VSEC",
+      "status": "pending-license-review"
+    },
+    {
+      "id": "Wikipedia",
+      "status": "pending-revision-and-attribution"
+    },
+    {
+      "id": "Wikidata",
+      "status": "planned"
+    },
+    {
+      "id": "Viet74K",
+      "status": "pending-license-review"
+    },
+    {
+      "id": "Tatoeba",
+      "status": "planned"
+    }
+  ]
+}
