@@ -1,0 +1,132 @@
+[
+  {
+    "repo": "reactjs/vi.react.dev",
+    "ref": "b149357cfb8ae87f02ef108132114e5641d5c16f",
+    "path": "src/content/learn/passing-props-to-a-component.md",
+    "local": "data/expansion/raw/react/passing-props-to-a-component.md",
+    "kind": "markdown",
+    "split": "train",
+    "license": "CC-BY-4.0",
+    "blob": "a721a62e9ff2e00e16b9723401515a365e629bf0"
+  },
+  {
+    "repo": "reactjs/vi.react.dev",
+    "ref": "b149357cfb8ae87f02ef108132114e5641d5c16f",
+    "path": "src/content/learn/referencing-values-with-refs.md",
+    "local": "data/expansion/raw/react/referencing-values-with-refs.md",
+    "kind": "markdown",
+    "split": "train",
+    "license": "CC-BY-4.0",
+    "blob": "fab6599f26d844d649d30cad4bea37e973579f19"
+  },
+  {
+    "repo": "reactjs/vi.react.dev",
+    "ref": "b149357cfb8ae87f02ef108132114e5641d5c16f",
+    "path": "src/content/learn/rendering-lists.md",
+    "local": "data/expansion/raw/react/rendering-lists.md",
+    "kind": "markdown",
+    "split": "train",
+    "license": "CC-BY-4.0",
+    "blob": "32f81c44707c4605f8bf7929eaf503f52e34d586"
+  },
+  {
+    "repo": "reactjs/vi.react.dev",
+    "ref": "b149357cfb8ae87f02ef108132114e5641d5c16f",
+    "path": "src/content/learn/responding-to-events.md",
+    "local": "data/expansion/raw/react/responding-to-events.md",
+    "kind": "markdown",
+    "split": "train",
+    "license": "CC-BY-4.0",
+    "blob": "17bd087ed25ba6c473806064aa2e572c39ad1d13"
+  },
+  {
+    "repo": "reactjs/vi.react.dev",
+    "ref": "b149357cfb8ae87f02ef108132114e5641d5c16f",
+    "path": "src/content/learn/sharing-state-between-components.md",
+    "local": "data/expansion/raw/react/sharing-state-between-components.md",
+    "kind": "markdown",
+    "split": "train",
+    "license": "CC-BY-4.0",
+    "blob": "cb04b622f06efb0d1383cf63b10f0d0ba90ddf16"
+  },
+  {
+    "repo": "reactjs/vi.react.dev",
+    "ref": "b149357cfb8ae87f02ef108132114e5641d5c16f",
+    "path": "src/content/learn/state-a-components-memory.md",
+    "local": "data/expansion/raw/react/state-a-components-memory.md",
+    "kind": "markdown",
+    "split": "train",
+    "license": "CC-BY-4.0",
+    "blob": "e7f34959308dd53790ca70dbc028851a6b4adc19"
+  },
+  {
+    "repo": "reactjs/vi.react.dev",
+    "ref": "b149357cfb8ae87f02ef108132114e5641d5c16f",
+    "path": "src/content/learn/thinking-in-react.md",
+    "local": "data/expansion/raw/react/thinking-in-react.md",
+    "kind": "markdown",
+    "split": "train",
+    "license": "CC-BY-4.0",
+    "blob": "1c19779af68bcfed7ac59d3c5ed752432aa3c43f"
+  },
+  {
+    "repo": "reactjs/vi.react.dev",
+    "ref": "b149357cfb8ae87f02ef108132114e5641d5c16f",
+    "path": "src/content/learn/updating-arrays-in-state.md",
+    "local": "data/expansion/raw/react/updating-arrays-in-state.md",
+    "kind": "markdown",
+    "split": "validation",
+    "license": "CC-BY-4.0",
+    "blob": "bd29c01e1391d45f3ad15ed5cfb71dc3c32c5190"
+  },
+  {
+    "repo": "reactjs/vi.react.dev",
+    "ref": "b149357cfb8ae87f02ef108132114e5641d5c16f",
+    "path": "src/content/learn/writing-markup-with-jsx.md",
+    "local": "data/expansion/raw/react/writing-markup-with-jsx.md",
+    "kind": "markdown",
+    "split": "validation",
+    "license": "CC-BY-4.0",
+    "blob": "5764dbc11f33a8b439eb3bc4f4768fb73c2dd88c"
+  },
+  {
+    "repo": "namnn-lang/castelj2026-vietnamese-corpus",
+    "ref": "d9c517fda29d3bb03807a667e01b434433448c62",
+    "path": "data/pd_texts/VH_0001_public_domain.txt",
+    "local": "data/expansion/raw/literature/VH_0001_public_domain.txt",
+    "kind": "verse",
+    "split": "train",
+    "license": "Public-Domain",
+    "blob": "5eaddc2479fdfff5663fdd03f55bab97c3618bc7"
+  },
+  {
+    "repo": "namnn-lang/castelj2026-vietnamese-corpus",
+    "ref": "d9c517fda29d3bb03807a667e01b434433448c62",
+    "path": "data/pd_texts/VH_0002_public_domain.txt",
+    "local": "data/expansion/raw/literature/VH_0002_public_domain.txt",
+    "kind": "verse",
+    "split": "train",
+    "license": "Public-Domain",
+    "blob": "f9e1e3566d2804ba6988564146e0957777b6c36c"
+  },
+  {
+    "repo": "duyet/vietnamese-namedb",
+    "ref": "2129070dde2471a2a2c0ef24a32c6c02ebd71805",
+    "path": "boy_one_word.txt",
+    "local": "data/expansion/raw/names/boy_one_word.txt",
+    "kind": "name-components",
+    "split": "lexicon",
+    "license": "MIT",
+    "blob": "0f594100d72a227962a1d216e0ada72c5b8071b9"
+  },
+  {
+    "repo": "duyet/vietnamese-namedb",
+    "ref": "2129070dde2471a2a2c0ef24a32c6c02ebd71805",
+    "path": "girl_one_word.txt",
+    "local": "data/expansion/raw/names/girl_one_word.txt",
+    "kind": "name-components",
+    "split": "lexicon",
+    "license": "MIT",
+    "blob": "630a6d815ea42eab25b085dd4a036a2c10b533e4"
+  }
+]
