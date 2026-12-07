@@ -78,7 +78,7 @@ class VinKey {
   if(!exact.length&&!opts.some(o=>o.route==='telex'||o.route==='vni'))add(-1,'unknown',0,raw);
   return opts.length?opts:[{id:-1,word:raw,route:'unknown',cost:0}];
  }
- transition(a,b){if(a.id<0||b.id<0)return Math.log(this.lm.probability(b.id<0?0:b.id));return this.lm.transition(a.id,b.id);}
+ transition(a,b){if(a.id<0||b.id<0)return Math.log(this.lm.probability(b.id));return this.lm.transition(a.id,b.id);}
  // Weighted Viterbi with a backward pass: margins compare complete paths, not just local frequency.
  solve(chain,repair){
   const options=chain.map(p=>this.options(p,repair));const forward=[],back=[];
@@ -102,7 +102,7 @@ class VinKey {
    let output=chosen.word,route=chosen.route;
    // Never silently autocorrect a real spelling or unfamiliar identifier. Suggest corrections;
    // only auto-apply fuzzy correction for an unknown word with contextual evidence and a clear margin.
-   if(route==='spelling'&&(fold(p.raw)!==p.key||this.lm.variants.has(p.key)||margin<Math.log(8)||!(support(prev,chosen)||support(chosen,next)))){output=p.raw;route='review-spelling';}
+   if(route==='spelling'&&(fold(p.raw)!==p.key||this.lm.variants.has(p.key)||/^\p{Lu}/u.test(p.raw)||margin<Math.log(8)||!(support(prev,chosen)||support(chosen,next)))){output=p.raw;route='review-spelling';}
    if((route==='cvnss'||route==='telex'||route==='vni')&&margin<Math.log(2)){output=p.raw;route='review-'+route;}
    p.output=output;p.route=route;p.margin=Number.isFinite(margin)?margin:null;
    p.candidates=[...new Set([output,...rank.map(o=>o.word),p.raw])].slice(0,8);
