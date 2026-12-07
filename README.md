@@ -1,6 +1,6 @@
-# VinKey 0.1 — Accentless-first Vietnamese Input Engine
+# VinKey 0.2 — Vietnamese Lexicon Intelligence
 
-VinKey là Studio nhập liệu tiếng Việt cục bộ. Gõ không dấu theo câu/cụm/đoạn; nếu đủ căn cứ thì khôi phục dấu. Telex/VNI chỉ là đường sửa khi khóa không dấu không khớp (hoặc chế độ gợi ý nâng cao). Một mô hình bigram có trọng số và Viterbi dùng chung cho mọi ứng viên. Danh sách cụm từ biên soạn nhỏ (25 cụm) bổ sung ưu tiên theo ngữ cảnh dài hơn; không phải mô hình trigram huấn luyện.
+VinKey là Studio nhập liệu tiếng Việt cục bộ. Gõ không dấu theo câu/cụm/đoạn; nếu đủ căn cứ thì khôi phục dấu. Telex/VNI chỉ là đường sửa khi khóa không dấu không khớp (hoặc chế độ gợi ý nâng cao). Bigram Viterbi v0.1 là baseline; v0.2 bổ sung bằng chứng N-gram 3–5 và beam search có giới hạn 32 trạng thái. Dữ liệu thật: 1.400 câu train UD-VTB và 60 câu seed; 1.448 câu sau khử trùng, 21.944 lượt âm tiết theo tokenizer chữ cái. 942 trigram, 362 fourgram, 157 fivegram giữ lại. Chế độ thận trọng đề xuất thay vì tự ghi đè khi tầng N-gram đổi lựa chọn.
 
 ## Dùng ngay
 
@@ -18,4 +18,7 @@ VinKey là Studio nhập liệu tiếng Việt cục bộ. Gõ không dấu theo
 `node test.cjs` (Node 22+). Các ví dụ ngữ cảnh in ra để xem xét, không phải chứng minh độ chính xác corpus. `converter.js` khớp blob của tệp người dùng cung cấp: 1d9d336bf19d8aa59807761cf02f99f35718748e.
 
 ## Giới hạn
-Preview, chưa phải bộ gõ Windows TSF/IBus; chưa benchmark độc lập, chưa xử lý đầy đủ mọi thứ tự nhập Telex/VNI, lỗi sửa còn giới hạn một phép chỉnh sửa, dự đoán tối đa 2 âm tiết theo bigram. Tên riêng không dấu và từ Anh/Việt đồng hình cần người dùng xác nhận; khoảng điểm không phải xác suất đã hiệu chuẩn. Không hứa luôn nhận diện đúng. Tài liệu nguồn mô hình xem SOURCES.md. Hai ZIP bon-sublime và vietnamese-keyboard/v7 chỉ tham khảo ý tưởng: bảo vệ tiếng Anh, dự đoán theo ngữ cảnh, danh sách ứng viên; không phân phối mã hoặc dữ liệu từ ZIP. Converter do người dùng cung cấp được giữ nguyên, quyền sử dụng/phân phối cần xác nhận riêng.
+Preview, chưa phải bộ gõ Windows TSF/IBus; chưa benchmark độc lập; dev UD-VTB dùng để đo pilot, có thể trùng corpus baseline, chưa xử lý đầy đủ mọi thứ tự nhập Telex/VNI, lỗi sửa còn giới hạn một phép chỉnh sửa, dự đoán tối đa 4 âm tiết khi có bằng chứng N-gram, fallback bigram. Tên riêng không dấu và từ Anh/Việt đồng hình cần người dùng xác nhận; khoảng điểm không phải xác suất đã hiệu chuẩn. Không hứa luôn nhận diện đúng. Tài liệu nguồn mô hình xem SOURCES.md. Hai ZIP bon-sublime và vietnamese-keyboard/v7 chỉ tham khảo ý tưởng: bảo vệ tiếng Anh, dự đoán theo ngữ cảnh, danh sách ứng viên; không phân phối mã hoặc dữ liệu từ ZIP. Converter do người dùng cung cấp được giữ nguyên, quyền sử dụng/phân phối cần xác nhận riêng.
+
+## Data v0.2
+[7 nhóm dữ liệu, nguồn và giấy phép](data/README.md). `npm run build:data` tái lập mô hình; `npm run export-lexicon` xuất toàn bộ ứng viên baseline; `npm run benchmark` đo dev. Chọn 1–5 gram hoặc baseline trực tiếp ở Studio. N-gram là bằng chứng điểm cộng trên LM cũ, chưa phải Modified Kneser–Ney huấn luyện quy mô lớn. Tập lỗi, tên riêng và guard là seed, không phải GOLD. Chưa triển khai cá nhân hóa lâu dài, 5M câu, 150K từ, 100K lỗi thật. Không thu thập văn bản cá nhân.

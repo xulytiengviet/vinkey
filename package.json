@@ -1,8 +1,11 @@
 {
   "name": "vinkey",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "scripts": {
-    "test": "node test.cjs"
+    "test": "node test.cjs && node test-v2.cjs",
+    "build:data": "node data/compiler.cjs",
+    "export-lexicon": "node data/export-lexicon.cjs",
+    "benchmark": "node benchmark.cjs"
   }
 }
