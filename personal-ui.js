@@ -13,11 +13,11 @@ function reflect(){
 }
 function fail(e){ready=false;state=P.empty();reflect();note('Bộ nhớ không khả dụng; cá nhân hóa đã tắt. '+String(e.message||e));onChange();}
 function enqueue(fn){serial=serial.then(fn).catch(fail);return serial;}
-function change(event){if(!ready)return Promise.resolve();const target=profile;return enqueue(async()=>{if(!ready)return;const next=await M.change(db,target,event);if(profile===target){state=next;reflect();onChange();}});}
+function change(event){if(!ready)return Promise.resolve();const target=profile;return enqueue(async()=>{if(!db)return;const next=await M.change(db,target,event);if(profile===target){state=next;reflect();onChange();}});}
 function load(id){ready=false;state=P.empty();profile=id;reflect();onChange();return enqueue(async()=>{if(!db)return;const next=await M.load(db,id);if(profile===id){state=next;ready=true;reflect();onChange();}});}
 function settings(){change({type:'settings',enabled:$('personal-enabled').checked,learning:$('learning').checked,domain:$('domain').value});}
-function snapshot(){return ready&&state.enabled?state:null;}
-function learn(e){if(!ready||!state.enabled||!state.learning)return;const domain=state.domain;return change({...e,domain});}
+function snapshot(){return ready&&state.enabled&&$('personal-enabled').checked&&$('domain').value===state.domain?state:null;}
+function learn(e){if(!snapshot()||!state.learning||!$('learning').checked)return;const domain=state.domain;return change({...e,domain});}
 function init(cb){onChange=cb;reflect();$('profile').onchange=()=>load($('profile').value);
  $('personal-enabled').onchange=$('learning').onchange=$('domain').onchange=settings;
  $('entry-save').onclick=()=>{const alias=$('entry-alias').value.trim(),text=$('entry-text').value.trim();try{P.update(state,{type:'put',alias,text,domain:state.domain,kind:$('entry-kind').value});}catch(e){note('Mục không hợp lệ: '+e.message);return;}change({type:'put',alias,text,domain:state.domain,kind:$('entry-kind').value});};

@@ -11,6 +11,7 @@
     "verify:expansion": "node data/expansion/build.cjs",
     "benchmark:expansion": "node benchmark-expansion.cjs",
     "import:local": "node data/expansion/import-local.cjs",
-    "benchmark:personal": "node benchmark-personal.cjs"
+    "benchmark:personal": "node benchmark-personal.cjs",
+    "test:browser": "node test-browser.cjs"
   }
 }

@@ -20,6 +20,7 @@ jobs:
       - run: npm run export-lexicon
       - run: npm run verify:expansion
       - run: npm test
+      - run: npm run test:browser
       - run: npm run benchmark | tee benchmark-result.txt
         shell: bash
       - run: npm run benchmark:expansion | tee benchmark-expansion.txt

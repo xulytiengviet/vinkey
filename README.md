@@ -36,3 +36,5 @@ Post-gate CI: [successful job and benchmark](https://github.com/xulytiengviet/vi
 
 ## v0.2.2 Personalization
 Opt-in browser-local IndexedDB (default/work/research profiles); explicit candidate clicks and accepted next-phrase suggestions only. Personal aliases and snippets require a click; ranking never rewrites the baseline output. Eight authored seed domain packs (71 terms). Counts bounded to 1,500 per table, 90-day decay at ranking, no full typing history. JSON export/import (import disables learning), per-entry delete, forget and reset. Structured identifier screening is heuristic, not complete PII detection. No cloud sync, encryption at rest or OS-wide password-field detection. Personal replay benchmark is synthetic and does not establish general accuracy. v0.2.2 is Preview.
+
+[Native v0.3 and optional Hán-Nôm roadmap](docs/v03-nom-roadmap.md). Browser integration test: npm run test:browser (Chrome/Chromium required). 
