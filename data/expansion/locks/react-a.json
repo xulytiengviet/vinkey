@@ -1,0 +1,92 @@
+[
+  {
+    "repo": "reactjs/vi.react.dev",
+    "ref": "b149357cfb8ae87f02ef108132114e5641d5c16f",
+    "path": "src/content/learn/adding-interactivity.md",
+    "local": "data/expansion/raw/react/adding-interactivity.md",
+    "kind": "markdown",
+    "split": "train",
+    "license": "CC-BY-4.0",
+    "blob": "c5033361e9c2250d9356233863518a7a95c97d90"
+  },
+  {
+    "repo": "reactjs/vi.react.dev",
+    "ref": "b149357cfb8ae87f02ef108132114e5641d5c16f",
+    "path": "src/content/learn/conditional-rendering.md",
+    "local": "data/expansion/raw/react/conditional-rendering.md",
+    "kind": "markdown",
+    "split": "train",
+    "license": "CC-BY-4.0",
+    "blob": "95be5d2e0181c35a52e1727fdf558b1e38403adb"
+  },
+  {
+    "repo": "reactjs/vi.react.dev",
+    "ref": "b149357cfb8ae87f02ef108132114e5641d5c16f",
+    "path": "src/content/learn/describing-the-ui.md",
+    "local": "data/expansion/raw/react/describing-the-ui.md",
+    "kind": "markdown",
+    "split": "train",
+    "license": "CC-BY-4.0",
+    "blob": "157996ea09eab0f7ddc89996ac919cd2a07f27dc"
+  },
+  {
+    "repo": "reactjs/vi.react.dev",
+    "ref": "b149357cfb8ae87f02ef108132114e5641d5c16f",
+    "path": "src/content/learn/editor-setup.md",
+    "local": "data/expansion/raw/react/editor-setup.md",
+    "kind": "markdown",
+    "split": "train",
+    "license": "CC-BY-4.0",
+    "blob": "2465b16bd6b20a72825b5ebc6c294d1126d2827c"
+  },
+  {
+    "repo": "reactjs/vi.react.dev",
+    "ref": "b149357cfb8ae87f02ef108132114e5641d5c16f",
+    "path": "src/content/learn/importing-and-exporting-components.md",
+    "local": "data/expansion/raw/react/importing-and-exporting-components.md",
+    "kind": "markdown",
+    "split": "train",
+    "license": "CC-BY-4.0",
+    "blob": "42f8d9fb72121fb03e4d5bcd2a54eba8b449b7e8"
+  },
+  {
+    "repo": "reactjs/vi.react.dev",
+    "ref": "b149357cfb8ae87f02ef108132114e5641d5c16f",
+    "path": "src/content/learn/installation.md",
+    "local": "data/expansion/raw/react/installation.md",
+    "kind": "markdown",
+    "split": "train",
+    "license": "CC-BY-4.0",
+    "blob": "4fff49bca61226d88008c880267d0fbca5fd8d4b"
+  },
+  {
+    "repo": "reactjs/vi.react.dev",
+    "ref": "b149357cfb8ae87f02ef108132114e5641d5c16f",
+    "path": "src/content/learn/javascript-in-jsx-with-curly-braces.md",
+    "local": "data/expansion/raw/react/javascript-in-jsx-with-curly-braces.md",
+    "kind": "markdown",
+    "split": "train",
+    "license": "CC-BY-4.0",
+    "blob": "98671b5b2357beaf848b2d55174153a42847d353"
+  },
+  {
+    "repo": "reactjs/vi.react.dev",
+    "ref": "b149357cfb8ae87f02ef108132114e5641d5c16f",
+    "path": "src/content/learn/keeping-components-pure.md",
+    "local": "data/expansion/raw/react/keeping-components-pure.md",
+    "kind": "markdown",
+    "split": "train",
+    "license": "CC-BY-4.0",
+    "blob": "70049e58e27939b0dd9f36d7ca1a4ba573d9f191"
+  },
+  {
+    "repo": "reactjs/vi.react.dev",
+    "ref": "b149357cfb8ae87f02ef108132114e5641d5c16f",
+    "path": "src/content/learn/managing-state.md",
+    "local": "data/expansion/raw/react/managing-state.md",
+    "kind": "markdown",
+    "split": "train",
+    "license": "CC-BY-4.0",
+    "blob": "4555893535b5f22aa328802fd310498449ede2f7"
+  }
+]
