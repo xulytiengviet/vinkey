@@ -3,12 +3,13 @@
   "version": "0.2.1",
   "private": true,
   "scripts": {
-    "test": "node test.cjs && node test-v2.cjs && node test-worker.cjs && node test-expansion.cjs",
+    "test": "node test.cjs && node test-v2.cjs && node test-worker.cjs && node test-expansion.cjs && node test-import.cjs",
     "build:data": "node data/compiler.cjs",
     "export-lexicon": "node data/export-lexicon.cjs",
     "benchmark": "node benchmark.cjs",
     "build:expansion": "node data/expansion/build.cjs --write",
     "verify:expansion": "node data/expansion/build.cjs",
-    "benchmark:expansion": "node benchmark-expansion.cjs"
+    "benchmark:expansion": "node benchmark-expansion.cjs",
+    "import:local": "node data/expansion/import-local.cjs"
   }
 }

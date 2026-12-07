@@ -1,0 +1,43 @@
+{
+  "commit": "7f5574e8c4d1a0b2b7f99f4c6887dd6cf0775d4e",
+  "run": 47730104633,
+  "artifact": "https://github.com/xulytiengviet/vinkey/actions/runs/47730104633/artifacts/16021456615",
+  "verifiedSources": 22,
+  "reproducibleOutputs": 8,
+  "verifiedAliases": 2540,
+  "ud": {
+    "rows": 1118,
+    "tokens": 27909,
+    "baseline": {
+      "correct": 25201,
+      "accuracy": 0.9029703679816546,
+      "exactAccuracy": 0.20304114490161002,
+      "p95Ms": 2.351491
+    },
+    "expanded": {
+      "correct": 25201,
+      "accuracy": 0.9029703679816546,
+      "exactAccuracy": 0.20304114490161002,
+      "p95Ms": 1.921673,
+      "highOrderChanges": 0
+    }
+  },
+  "react": {
+    "rows": 77,
+    "tokens": 2836,
+    "baseline": {
+      "correct": 2688,
+      "accuracy": 0.9478138222849083,
+      "exactAccuracy": 0.2727272727272727,
+      "p95Ms": 1.89348
+    },
+    "expanded": {
+      "correct": 2689,
+      "accuracy": 0.9481664315937941,
+      "exactAccuracy": 0.2727272727272727,
+      "p95Ms": 12.407306,
+      "highOrderChanges": 1
+    }
+  },
+  "limits": "Letter-token metric case-insensitive, upstream overlap unknown, two heldout docs only, Node CI timings not native keyboard. Not 100% restoration or stable."
+}
