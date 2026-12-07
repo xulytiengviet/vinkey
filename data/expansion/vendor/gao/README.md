@@ -1,0 +1,1 @@
+Unmodified reference files from tamnd/gao commit 653c19f1bca75e7e4c47c8278bec4cc7d2ff4c42; MIT license at data/licenses/GAO-MIT.txt. Not a standalone Go package. VinKey ports Fold and mill.Key semantics to JavaScript for matching only, not rewriting Unicode. Gao corpus is not included.

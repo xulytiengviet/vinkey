@@ -1,0 +1,260 @@
+{
+  "schema": "vinkey-source-catalog/1",
+  "references": [
+    {
+      "repo": "minhqnd/vietnamese-data",
+      "revision": "80945cf0b06018e67bfb48395a758a067705679c",
+      "status": "catalog-only",
+      "reason": "No root LICENSE; upstream rights vary, opensub and wiki origin unknown. No corpus archives redistributed.",
+      "items": [
+        {
+          "path": "README.md",
+          "blob": "3e521ab2831353bc1e4500e4dbf90c1f781342c6",
+          "bytes": 1833,
+          "status": "pending-rights"
+        },
+        {
+          "path": "combined.sent.7z",
+          "blob": "5523c1583047d7719ff7791fb6b91fbc635e8e2f",
+          "bytes": 77245984,
+          "status": "pending-rights"
+        },
+        {
+          "path": "combined.txt.7z.aa",
+          "blob": "d267567d9a87c7cfc1120593fb9a411b4cc3f202",
+          "bytes": 90000000,
+          "status": "pending-rights"
+        },
+        {
+          "path": "combined.txt.7z.ab",
+          "blob": "cbe05ed40d68c7db339bb3608a3ad4d47b998aca",
+          "bytes": 89789680,
+          "status": "pending-rights"
+        },
+        {
+          "path": "combined.xyz.7z",
+          "blob": "c07e4d02d1bda84319f0d84e01d7012bdd5ec519",
+          "bytes": 85864661,
+          "status": "pending-rights"
+        },
+        {
+          "path": "create_train_dev_test.sh",
+          "blob": "8f75319367732c2598a144d12f9acf0aaa5b47fc",
+          "bytes": 1185,
+          "status": "pending-rights"
+        },
+        {
+          "path": "decompress.sh",
+          "blob": "abaf736569c9e69329467576cfe48b0a2d9571f6",
+          "bytes": 297,
+          "status": "pending-rights"
+        },
+        {
+          "path": "dict/README.md",
+          "blob": "10018230e2c80fb7cee710ffd856115418c880e9",
+          "bytes": 374,
+          "status": "pending-rights"
+        },
+        {
+          "path": "dict/anhviet109K.txt",
+          "blob": "5898a1b548b28c13485189fdf8e943dc586e9c8c",
+          "bytes": 14828109,
+          "status": "pending-rights"
+        },
+        {
+          "path": "dict/danhtu.txt",
+          "blob": "36ab73a8c4394457f54d6597eda9086ebd7a7827",
+          "bytes": 105650,
+          "status": "pending-rights"
+        },
+        {
+          "path": "dict/danhtunhanxung.txt",
+          "blob": "9bf1f6387937134fefc6abaa87ea5bf4e4388752",
+          "bytes": 578,
+          "status": "pending-rights"
+        },
+        {
+          "path": "dict/dongtu.txt",
+          "blob": "453722b45c237d546a32662e9bf8eb25771613bb",
+          "bytes": 75761,
+          "status": "pending-rights"
+        },
+        {
+          "path": "dict/lientu.txt",
+          "blob": "577be8fe2b4eb8addcc7f50bfc7fa4d92695f7cb",
+          "bytes": 967,
+          "status": "pending-rights"
+        },
+        {
+          "path": "dict/name_boy.txt",
+          "blob": "df70de0e3ac474f7f80042436cdb5fb06834f3bc",
+          "bytes": 15169,
+          "status": "pending-rights"
+        },
+        {
+          "path": "dict/name_girl.txt",
+          "blob": "337108d4d8c92b4bdf88aa37c56715d2ee9a3226",
+          "bytes": 15440,
+          "status": "pending-rights"
+        },
+        {
+          "path": "dict/photu.txt",
+          "blob": "dca1a6c4a7789b4b29d6827222d4c2971f8cd6d8",
+          "bytes": 4879,
+          "status": "pending-rights"
+        },
+        {
+          "path": "dict/tenrieng.txt",
+          "blob": "05fe76b25076755c183c5605392eca5aff6eba30",
+          "bytes": 63224,
+          "status": "pending-rights"
+        },
+        {
+          "path": "dict/tinhtu.txt",
+          "blob": "cbfa71f34d83639d456e42cc922cef3bbde30e1f",
+          "bytes": 58104,
+          "status": "pending-rights"
+        },
+        {
+          "path": "dict/trotu.txt",
+          "blob": "1581b76e135837ec86a09288d3f2f3698415c8e3",
+          "bytes": 22,
+          "status": "pending-rights"
+        },
+        {
+          "path": "dict/tudien-ast.txt",
+          "blob": "70bc909509872ac4337eea6d5a53e4f1b95b5b44",
+          "bytes": 485562,
+          "status": "pending-rights"
+        },
+        {
+          "path": "dict/viet39K.txt",
+          "blob": "54f42f3b1b9b89d61f8798c5b1f3349bed80f033",
+          "bytes": 435274,
+          "status": "pending-rights"
+        },
+        {
+          "path": "dict/vnedict.txt",
+          "blob": "6f46ab35c8b28a07cb6510e2c2a984bf4779abdc",
+          "bytes": 2195317,
+          "status": "pending-rights"
+        },
+        {
+          "path": "fb_comments.txt.7z",
+          "blob": "eaa316f5225dcc6c36a57d5803307ad0a69b8caa",
+          "bytes": 97342595,
+          "status": "pending-rights"
+        },
+        {
+          "path": "news_titles.txt.7z.aa",
+          "blob": "79b12280228026c95fe5be7f0b7f6124b9316511",
+          "bytes": 70000000,
+          "status": "pending-rights"
+        },
+        {
+          "path": "news_titles.txt.7z.ab",
+          "blob": "54691226578192d6c42b4c1c50ad4ba14efc71ed",
+          "bytes": 51527040,
+          "status": "pending-rights"
+        },
+        {
+          "path": "news_titles_utf8.7z",
+          "blob": "56438dbe384faa6758d83cf7e09800366772dc17",
+          "bytes": 57764874,
+          "status": "pending-rights"
+        },
+        {
+          "path": "opensub.txt.7z",
+          "blob": "2c2ee8e42d2504df9bc21ec09670ee7c0c9d32d8",
+          "bytes": 32184675,
+          "status": "pending-rights"
+        },
+        {
+          "path": "others/CLC_Parallel_Corpus_Tool.7z",
+          "blob": "31255ae4be5c3da57c0899db6de6f97887191bc3",
+          "bytes": 7660512,
+          "status": "pending-rights"
+        },
+        {
+          "path": "others/MT-EV-VLSP2020.7z",
+          "blob": "71d43907001276ce7b3634419444fa8ed48d1545",
+          "bytes": 80175324,
+          "status": "pending-rights"
+        },
+        {
+          "path": "others/results/tknz_00-phase_1_inital-600mb_news/_tach_tu_problems.txt",
+          "blob": "078edfff50d608817498fa881537b043b2e13077",
+          "bytes": 96507,
+          "status": "pending-rights"
+        },
+        {
+          "path": "others/results/tknz_00-phase_1_inital-600mb_news/oov1.txt",
+          "blob": "fb3526c5e43094feea3cd7a1e88dec361e7f8bb2",
+          "bytes": 65581,
+          "status": "pending-rights"
+        },
+        {
+          "path": "others/results/tknz_00-phase_1_inital-600mb_news/oov2.txt",
+          "blob": "d0e219a4d9d5fd7043fae1f5d3bd8eed688fa517",
+          "bytes": 1319644,
+          "status": "pending-rights"
+        },
+        {
+          "path": "others/results/tknz_00-phase_1_inital-600mb_news/syllables1.txt",
+          "blob": "4ec4563839fa9d8823b0b548e92848b8fde84857",
+          "bytes": 147531,
+          "status": "pending-rights"
+        },
+        {
+          "path": "others/results/tknz_00-phase_1_inital-600mb_news/syllables2.txt",
+          "blob": "4d1d600e067eb249bed90feadc11f6efdb3384d8",
+          "bytes": 28047,
+          "status": "pending-rights"
+        },
+        {
+          "path": "others/results/tknz_01-phase_1-600mb_news.7z",
+          "blob": "c521ca51b66e2b390726b5d23a8f35dfe55864ce",
+          "bytes": 2585223,
+          "status": "pending-rights"
+        },
+        {
+          "path": "others/results/tknz_02-phase_1-440mb_fb_comments.7z",
+          "blob": "e3ec96b44fec9aab33d6cdedf99aef8c859c8800",
+          "bytes": 9210893,
+          "status": "pending-rights"
+        },
+        {
+          "path": "vi_wiki_all.txt.7z.aa",
+          "blob": "da7574e13abb6a47e2667ab902abec2357756172",
+          "bytes": 72000000,
+          "status": "pending-rights"
+        },
+        {
+          "path": "vi_wiki_all.txt.7z.ab",
+          "blob": "7b3bd778c2629c95ea79ac69d5e56f3db772ee7d",
+          "bytes": 70301697,
+          "status": "pending-rights"
+        },
+        {
+          "path": "vietai_sat.txt.7z",
+          "blob": "745ac1e0c3ed7415863666f6eba750aeaf65fbf1",
+          "bytes": 98950356,
+          "status": "pending-rights"
+        },
+        {
+          "path": "vlc.xyz",
+          "blob": "16908e0b4b0020ffade7fa1c9d264a7f25aa936e",
+          "bytes": 20812813,
+          "status": "pending-rights"
+        }
+      ]
+    },
+    {
+      "repo": "tamnd/gao",
+      "revision": "653c19f1bca75e7e4c47c8278bec4cc7d2ff4c42",
+      "status": "code-adapted",
+      "license": "MIT",
+      "reason": "README says no snapshot published; 300B is target; normalize/fold.go and mill/shingle.go vendored verbatim; JS port used in importer."
+    }
+  ]
+}
