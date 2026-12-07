@@ -33,3 +33,8 @@ The model is loaded once per Web Worker from the same origin. No typed text leav
 The optional chat expansion table adapts a subset of `vicare_safe/text.py` at
 [ViCare-Safe d0aaeb9](https://github.com/chinguyenkhac/ViCare/blob/d0aaeb9c618afe206dd8b17f9ab37a4593692fd3/vicare_safe/text.py).
 See [the MIT notice](vendor/VICARE-LICENSE.txt). No ViHealthQA records, retrieval models or clinical outputs are distributed.
+
+## VinKey modifications
+
+- VinKey adds independent input aliases, edit-distance candidates, explicit CVNSS4.0/literal routing and weighted Viterbi. The 25 phrase prior entries are authored here as a small illustrative lexicon, not an independently evaluated corpus; `cai ban go` was added after a detected bigram failure. They are not copied from the ZIPs.
+- `converter.js` is the exact user-provided converter (Git blob `1d9d336bf19d8aa59807761cf02f99f35718748e`), with its original header preserved. No separate redistribution license is asserted for it.

@@ -1,6 +1,6 @@
 # VinKey 0.1 — Accentless-first Vietnamese Input Engine
 
-VinKey là Studio nhập liệu tiếng Việt cục bộ. Gõ không dấu theo câu/cụm/đoạn; nếu đủ căn cứ thì khôi phục dấu. Telex/VNI chỉ là đường sửa khi khóa không dấu không khớp (hoặc chế độ gợi ý nâng cao). Một mô hình bigram có trọng số và Viterbi dùng chung cho mọi ứng viên.
+VinKey là Studio nhập liệu tiếng Việt cục bộ. Gõ không dấu theo câu/cụm/đoạn; nếu đủ căn cứ thì khôi phục dấu. Telex/VNI chỉ là đường sửa khi khóa không dấu không khớp (hoặc chế độ gợi ý nâng cao). Một mô hình bigram có trọng số và Viterbi dùng chung cho mọi ứng viên. Danh sách cụm từ biên soạn nhỏ (25 cụm) bổ sung ưu tiên theo ngữ cảnh dài hơn; không phải mô hình trigram huấn luyện.
 
 ## Dùng ngay
 

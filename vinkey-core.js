@@ -40,6 +40,8 @@ function scan(text){
   return {raw,start,key,kind};
  });
 }
+// Small hand-authored phrase prior, editable independently of the statistical model.
+const PHRASES=["cái bàn gỗ","cái bàn học","cái bàn ăn","bàn gỡ hòa","bàn gỡ hoà","văn bản pháp luật","nghiên cứu khoa học","hệ thống thông tin địa lý","công nghệ thông tin","trí tuệ nhân tạo","quản lý tài nguyên","bảo vệ môi trường","sửa chữa máy","sữa tươi nguyên chất","công trình xây dựng","trân trọng cảm ơn","hợp đồng lao động","cơ sở dữ liệu","đào tạo đại học","kết quả nghiên cứu","phương pháp nghiên cứu","điện thoại thông minh","chữ quốc ngữ","tiếng việt có dấu","tiếng việt không dấu"].map(p=>({words:p.split(' '),key:fold(p).split(' ')}));
 class VinKey {
  constructor(model){
   this.lm=new R.BigramRestorer(model);this.words=model.words;
@@ -81,7 +83,12 @@ class VinKey {
  transition(a,b){if(a.id<0||b.id<0)return Math.log(this.lm.probability(b.id));return this.lm.transition(a.id,b.id);}
  // Weighted Viterbi with a backward pass: margins compare complete paths, not just local frequency.
  solve(chain,repair){
-  const options=chain.map(p=>this.options(p,repair));const forward=[],back=[];
+  const options=chain.map(p=>this.options(p,repair));
+  // Exact phrase evidence only; never modify protected, marked or Unicode input.
+  const preferred=chain.map(()=>new Set());
+  for(let i=0;i<chain.length;i++)for(const p of PHRASES){if(i+p.words.length>chain.length)continue;if(p.key.every((k,j)=>chain[i+j].kind==='word'&&chain[i+j].key===k))p.words.forEach((w,j)=>preferred[i+j].add(w));}
+  options.forEach((list,i)=>{if(preferred[i].size===1)for(const o of list)if(o.route==='accentless'&&preferred[i].has(lower(o.word)))o.cost-=6;});
+  const forward=[],back=[];
   for(let i=0;i<options.length;i++){
    const layer=[],parents=[];
    for(const cur of options[i]){
