@@ -22,3 +22,6 @@ Preview, chưa phải bộ gõ Windows TSF/IBus; chưa benchmark độc lập; d
 
 ## Data v0.2
 [7 nhóm dữ liệu, nguồn và giấy phép](data/README.md). `npm run build:data` tái lập mô hình; `npm run export-lexicon` xuất toàn bộ ứng viên baseline; `npm run benchmark` đo dev. Chọn 1–5 gram hoặc baseline trực tiếp ở Studio. N-gram là bằng chứng điểm cộng trên LM cũ, chưa phải Modified Kneser–Ney huấn luyện quy mô lớn. Tập lỗi, tên riêng và guard là seed, không phải GOLD. Chưa triển khai cá nhân hóa lâu dài, 5M câu, 150K từ, 100K lỗi thật. Không thu thập văn bản cá nhân.
+
+### Pilot benchmark and performance gate
+[First measured result](data/manifests/benchmark-pilot.json): 1,118 dev sentences, 90.30% letter-token accuracy, 20.30% sentence accuracy for both variants; no improvement observed. A folded-key evidence gate skips the high-order beam if no retained 3–5 gram can alter the baseline spelling. A controlled regression demonstrates actual higher-order reranking. The gate is an optimization, not proof of improved language quality. See latest CI for post-gate timings.

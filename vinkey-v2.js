@@ -10,6 +10,7 @@ class ContextModel{
   this.maps=pack.grams.map((rows,i)=>{const map=new Map();for(const [key,count] of rows){if(typeof key!=='string'||key.split(' ').length!==i+1||!Number.isSafeInteger(count)||count<1||map.has(key))throw Error('Invalid ngram row');map.set(key,count);}return map;});
   this.outgoing=this.maps.map((m,i)=>{const out=new Map();if(i===0)return out;for(const [k,count] of m){const j=k.lastIndexOf(' '),h=k.slice(0,j),word=k.slice(j+1);if(!out.has(h))out.set(h,[]);out.get(h).push({word,count});}for(const v of out.values())v.sort((a,b)=>b.count-a.count||cmp(a.word,b.word));return out;});
   this.counts=pack.retained;
+  this.folded=this.maps.map((m,i)=>{const index=new Map();if(i<2)return index;for(const key of m.keys()){const f=fold(key);if(!index.has(f))index.set(f,[]);index.get(f).push(key);}return index;});
  }
  // Interpolated, smoothed counts with the established base LM as fallback.
  // Only positive evidence from order >=3 triggers reranking, not an invented trigram from bigram.
@@ -34,6 +35,19 @@ class VinKeyV2 extends B.VinKey{
  solve(chain,repair){
   super.solve(chain,repair);
   if(!this.useContext||chain.length<3)return;
+  // Fast gate: only search when a retained higher-order gram actually proposes
+  // a different spelling of the baseline's accentless sequence.
+  const output=chain.map(p=>norm(p.output??p.raw)), folded=output.map(fold);
+  let potential=false;
+  for(let i=0;i<chain.length&&!potential;i++)for(let n=3;n<=5&&i+n<=chain.length;n++){
+   const f=folded.slice(i,i+n).join(' '),original=output.slice(i,i+n).join(' ');
+   for(const key of this.context.folded[n-1].get(f)||[]){
+    if(key===original)continue;
+    const w=key.split(' ');
+    if(w.every((word,j)=>word===output[i+j]||chain[i+j].route==='accentless')&&w.some((word,j)=>word!==output[i+j]&&this.lm.ids.has(word))){potential=true;break;}
+   }
+  }
+  if(!potential)return;
   // Use baseline candidate generation and safety decisions. Only exact unaccented
   // alternatives participate in higher-order decoding; literal, spelling, Unicode and explicit codec are frozen.
   const lists=chain.map(p=>{

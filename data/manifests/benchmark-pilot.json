@@ -1,0 +1,25 @@
+{
+  "commit": "d95c37cc5be677167f2bd57dd20385347da27888",
+  "workflow": "https://github.com/xulytiengviet/vinkey/actions/runs/47727137963",
+  "scope": "Official UD-VTB dev, exact folded duplicates excluded, baseline corpus overlap unknown; pilot only",
+  "excluded": 5,
+  "sentences": 1118,
+  "units": 27909,
+  "baseline": {
+    "correct": 25201,
+    "exactSentences": 227,
+    "accuracy": 0.9029703679816546,
+    "exactSentenceAccuracy": 0.20304114490161002,
+    "p95Ms": 1.255534,
+    "highOrderChanges": 0
+  },
+  "v02BeforeGate": {
+    "correct": 25201,
+    "exactSentences": 227,
+    "accuracy": 0.9029703679816546,
+    "exactSentenceAccuracy": 0.20304114490161002,
+    "p95Ms": 12.217323,
+    "highOrderChanges": 0
+  },
+  "conclusion": "No observed accuracy improvement; gate and controlled fixture added; not Stable."
+}
