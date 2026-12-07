@@ -66,6 +66,25 @@
     {
       "id": "Tatoeba",
       "status": "planned"
+    },
+    {
+      "id": "minhqnd-vietnamese-data",
+      "status": "catalog-only",
+      "revision": "80945cf0b06018e67bfb48395a758a067705679c",
+      "url": "https://github.com/minhqnd/vietnamese-data",
+      "license": null
+    },
+    {
+      "id": "gao",
+      "status": "code-adapted",
+      "revision": "653c19f1bca75e7e4c47c8278bec4cc7d2ff4c42",
+      "url": "https://github.com/tamnd/gao",
+      "license": "MIT"
+    },
+    {
+      "id": "expansion",
+      "status": "included",
+      "scope": "pinned per-document licenses and source locks in data/expansion/locks"
     }
   ]
 }

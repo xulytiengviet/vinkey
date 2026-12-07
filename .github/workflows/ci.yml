@@ -18,10 +18,15 @@ jobs:
       - run: npm run build:data
       - run: git diff --exit-code -- data/03-context/ngram-v2.json data/02-lexicon
       - run: npm run export-lexicon
+      - run: npm run verify:expansion
       - run: npm test
       - run: npm run benchmark | tee benchmark-result.txt
         shell: bash
+      - run: npm run benchmark:expansion | tee benchmark-expansion.txt
+        shell: bash
       - uses: actions/upload-artifact@v4
         with:
-          name: vinkey-v02-benchmark
-          path: benchmark-result.txt
+          name: vinkey-v021-benchmark
+          path: |
+            benchmark-result.txt
+            benchmark-expansion.txt

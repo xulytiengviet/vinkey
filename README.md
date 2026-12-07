@@ -1,4 +1,4 @@
-# VinKey 0.2 — Vietnamese Lexicon Intelligence
+# VinKey 0.2.1 — Data Expansion
 
 VinKey là Studio nhập liệu tiếng Việt cục bộ. Gõ không dấu theo câu/cụm/đoạn; nếu đủ căn cứ thì khôi phục dấu. Telex/VNI chỉ là đường sửa khi khóa không dấu không khớp (hoặc chế độ gợi ý nâng cao). Bigram Viterbi v0.1 là baseline; v0.2 bổ sung bằng chứng N-gram 3–5 và beam search có giới hạn 32 trạng thái. Dữ liệu thật: 1.400 câu train UD-VTB và 60 câu seed; 1.448 câu sau khử trùng, 21.944 lượt âm tiết theo tokenizer chữ cái. 942 trigram, 362 fourgram, 157 fivegram giữ lại. Chế độ thận trọng đề xuất thay vì tự ghi đè khi tầng N-gram đổi lựa chọn.
 
@@ -27,3 +27,6 @@ Preview, chưa phải bộ gõ Windows TSF/IBus; chưa benchmark độc lập; d
 [First measured result](data/manifests/benchmark-pilot.json): 1,118 dev sentences, 90.30% letter-token accuracy, 20.30% sentence accuracy for both variants; no improvement observed. A folded-key evidence gate skips the high-order beam if no retained 3–5 gram can alter the baseline spelling. A controlled regression demonstrates actual higher-order reranking. The gate is an optimization, not proof of improved language quality. See latest CI for post-gate timings.
 
 Post-gate CI: [successful job and benchmark](https://github.com/xulytiengviet/vinkey/actions/runs/47727298831). v0.2 P95 1.41 ms, baseline 1.61 ms in this run (hosted Ubuntu, not a Windows typing latency guarantee). Both retain 90.30% letter-token and 20.30% sentence accuracy; zero higher-order automatic changes on dev. Controlled 5-gram fixture and worker integration passed. See benchmark manifest for both runs.
+
+## v0.2.1 Data Expansion
+22 pinned input files: 18 React docs (16 train, 2 validation), 2 public-domain literary files, 2 name-component lists. 4,066 new deduplicated train segments/38,374 letter units, 77 held-out segments before filtering. Expanded counts [3486,6601,2416,995,452]; 2,540 verified candidate aliases (not GOLD) and 444 one-word name components. Runtime order=6 enables expanded context and review-only aliases; order=5 retains v0.2 and order=2 bigram. MIT Gao Fold/mill.Key adapted for data matching (no display text rewriting). Minhqnd archive catalog only: no blanket license and missing provenance. Gao 300B target not a published corpus. `npm run verify:expansion` verifies source Git blobs and regenerates all outputs byte-for-byte; `npm run build:expansion` rebuilds them; `npm run benchmark:expansion` runs separate UD/React comparisons. See data/expansion/README.md for licensing and limits. Expansion preview, not 100% language accuracy.
