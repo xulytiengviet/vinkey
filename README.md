@@ -25,3 +25,5 @@ Preview, chưa phải bộ gõ Windows TSF/IBus; chưa benchmark độc lập; d
 
 ### Pilot benchmark and performance gate
 [First measured result](data/manifests/benchmark-pilot.json): 1,118 dev sentences, 90.30% letter-token accuracy, 20.30% sentence accuracy for both variants; no improvement observed. A folded-key evidence gate skips the high-order beam if no retained 3–5 gram can alter the baseline spelling. A controlled regression demonstrates actual higher-order reranking. The gate is an optimization, not proof of improved language quality. See latest CI for post-gate timings.
+
+Post-gate CI: [successful job and benchmark](https://github.com/xulytiengviet/vinkey/actions/runs/47727298831). v0.2 P95 1.41 ms, baseline 1.61 ms in this run (hosted Ubuntu, not a Windows typing latency guarantee). Both retain 90.30% letter-token and 20.30% sentence accuracy; zero higher-order automatic changes on dev. Controlled 5-gram fixture and worker integration passed. See benchmark manifest for both runs.

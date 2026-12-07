@@ -21,5 +21,25 @@
     "p95Ms": 12.217323,
     "highOrderChanges": 0
   },
-  "conclusion": "No observed accuracy improvement; gate and controlled fixture added; not Stable."
+  "conclusion": "No observed accuracy improvement on dev; controlled disambiguation works, gate reduces observed overhead; Preview only.",
+  "postGate": {
+    "commit": "5b10f9f70de018cf6852dca226fe63c90a1b3c62",
+    "workflow": "https://github.com/xulytiengviet/vinkey/actions/runs/47727298831",
+    "artifact": "https://github.com/xulytiengviet/vinkey/actions/runs/47727298831/artifacts/16019069548",
+    "baseline": {
+      "correct": 25201,
+      "exactSentences": 227,
+      "p95Ms": 1.608461
+    },
+    "v02": {
+      "correct": 25201,
+      "exactSentences": 227,
+      "p95Ms": 1.405104,
+      "highOrderChanges": 0
+    },
+    "controlledFiveGram": "passed",
+    "workerIntegration": "passed",
+    "reproduciblePack": "passed",
+    "note": "Different CI runs, timings not controlled PC benchmarks; no accuracy gain on dev."
+  }
 }
